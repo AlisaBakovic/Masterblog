@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Update Blog Post</title>
+</head>
+<body>
+    <h1>Update Blog Post</h1>
+    <form method="POST" action="/update/{{ post.id }}">
+        <label for="author">Author:</label><br>
+        <input type="text" id="author" name="author" value="{{ post.author }}" required><br>
+
+        <label for="title">Title:</label><br>
+        <input type="text" id="title" name="title" value="{{ post.title }}" required><br>
+
+        <label for="content">Content:</label>
+        <textarea id="content" name="content" required>{{ post.content }}</textarea><br><br>
+
+        <input type="submit" value="Update Post">
+    </form>
+    <p><a href="/">Back to Home</a></p>
+
+</body>
+</html>

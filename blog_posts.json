@@ -1,0 +1,16 @@
+[
+    {
+        "id": 1,
+        "author": "Max",
+        "title": "Post",
+        "content": "Last post\r\n",
+        "likes": 2
+    },
+    {
+        "id": 2,
+        "author": "p",
+        "title": "a",
+        "content": "d",
+        "likes": 1
+    }
+]
